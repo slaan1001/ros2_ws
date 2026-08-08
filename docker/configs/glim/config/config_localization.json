@@ -1,0 +1,21 @@
+{
+  "localization": {
+    "map_path": "/opt/ros_ws/src/glim_localization/maps/merged_cleaned.ply",
+    "max_iterations": 20,
+    "downsample_resolution": 0.2,
+    "vgicp_resolution": 0.5,
+    "vgicp_voxelmap_levels": 3,
+    "vgicp_voxelmap_scaling_factor": 2.0,
+    "keyframe_update_interval_trans": 0.5,
+    "keyframe_update_interval_rot": 0.2,
+    "keyframe_randomsampling_rate": 0.2,
+    "odom_noise_sigma": 0.02,
+    "map_frame_id": "map",
+    "enable_grid_search_init": true,
+    "init_search_grid_resolution": 3.0,
+    "init_search_yaw_step_deg": 15.0,
+    "init_search_min_inlier_ratio": 0.80,
+    "init_search_max_rmse": 0.30,
+    "publish_tf": true
+  }
+}

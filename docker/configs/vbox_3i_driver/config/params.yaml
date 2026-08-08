@@ -1,0 +1,4 @@
+/**:
+  ros__parameters:
+    interface: "can0"
+    dbc_filepath: "/opt/ros_ws/src/vbox_3i_driver/data/terrabot2.DBC"

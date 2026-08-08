@@ -1,0 +1,1 @@
+ros2 launch terrabot terrabot_bringup.launch.py use_sim_time:=true config_path:=~/glim_config/config use_composition:=true use_intra_process_comms:=true

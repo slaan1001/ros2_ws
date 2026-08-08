@@ -1,0 +1,9 @@
+free_thresh: 0.25
+image: merged_cleaned_Off_ground_points_segmented.pgm
+negate: 0
+occupied_thresh: 0.65
+origin:
+- -110.4
+- -85.55000000000001
+- 0.0
+resolution: 0.05

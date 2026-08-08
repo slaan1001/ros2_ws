@@ -1,0 +1,21 @@
+[submodule "src/vbox_3i_driver"]
+	path = src/vbox_3i_driver
+	url = https://github.com/slaan1001/vbox_3i_driver.git
+[submodule "src/glim_localization"]
+	path = src/glim_localization
+	url = https://github.com/slaan1001/glim_localization.git
+[submodule "src/terrabot"]
+	path = src/terrabot
+	url = https://github.com/slaan1001/terrabot.git
+[submodule "src/nav2_config"]
+	path = src/nav2_config
+	url = https://github.com/slaan1001/nav2_config.git
+[submodule "src/velodyne"]
+	path = src/velodyne
+	url = https://github.com/slaan1001/nav2_config.git
+[submodule "src/dbcppp"]
+	path = src/dbcppp
+	url = https://github.com/xR3b0rn/dbcppp.git
+[submodule "src/glim_ext"]
+	path = src/glim_ext
+	url = https://github.com/koide3/glim_ext.git

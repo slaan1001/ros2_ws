@@ -1,0 +1,170 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 769 Message1: 8 Vector__XXX
+ SG_ Satellites : 7|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Time_since_midnight_UTC : 15|24@0+ (0.01,0) [0|0] "seconds" Vector__XXX
+ SG_ Latitude : 39|32@0- (1e-05,0) [0|0] "Minutes" Vector__XXX
+
+BO_ 770 Message2: 8 Vector__XXX
+ SG_ Position_Longitude : 7|32@0- (-1e-05,0) [0|0] "Minutes" Vector__XXX
+ SG_ Speed_knots : 39|16@0+ (0.01,0) [0|0] "Knots" Vector__XXX
+ SG_ Heading : 55|16@0+ (0.01,0) [0|0] "Degrees" Vector__XXX
+ SG_ Speed_kmh : 39|16@0+ (0.01852,0) [0|0] "km/h" Vector__XXX
+ SG_ Speed_mph : 39|16@0+ (0.0115078,0) [0|0] "mph" Vector__XXX
+ SG_ Speed_ms : 39|16@0+ (0.00514444,0) [0|0] "m/s" Vector__XXX
+
+BO_ 771 Message3: 8 Vector__XXX
+ SG_ Altitude : 7|24@0- (0.01,0) [0|0] "Metres" Vector__XXX
+ SG_ Vertical_Velocity_ms : 31|16@0- (0.01,0) [0|0] "m/s" Vector__XXX
+ SG_ Vertical_Velocity_knots : 31|16@0- (0.01943844,0) [0|0] "Knots" Vector__XXX
+ SG_ Vertical_Velocity_kmh : 31|16@0- (0.036,0) [0|0] "km/h" Vector__XXX
+ SG_ Vertical_Velocity_mph : 31|16@0- (0.02236936,0) [0|0] "mph" Vector__XXX
+ SG_ Logging_Status : 52|1@0+ (1,0) [0|0] "On/Off" Vector__XXX
+ SG_ DGPS : 61|1@0+ (1,0) [0|0] "On/Off" Vector__XXX
+ SG_ Brake_trigger : 60|1@0+ (1,0) [0|0] "On/Off" Vector__XXX
+ SG_ Dual_Lock : 58|1@0+ (1,0) [0|0] "On/Off" Vector__XXX
+
+BO_ 774 Message4: 8 Vector__XXX
+ SG_ True_Heading : 23|16@0+ (0.01,0) [0|0] "degrees" Vector__XXX
+ SG_ Slip_Angle : 39|16@0- (0.01,0) [0|0] "degrees" Vector__XXX
+ SG_ Pitch_Angle : 55|16@0- (0.01,0) [0|0] "degrees" Vector__XXX
+ SG_ Speed_Quality_kmh : 7|16@0- (0.01,0) [0|0] "km/h" Vector__XXX
+ SG_ Speed_Quality_mph : 7|16@0- (0.006213712,0) [0|0] "mph" Vector__XXX
+ SG_ Speed_Quality_knots : 7|16@0- (0.00539957,0) [0|0] "Knots" Vector__XXX
+ SG_ Speed_Quality_mps : 7|16@0- (0.00277778,0) [0|0] "m/s" Vector__XXX
+
+BO_ 775 Message5: 8 Vector__XXX
+ SG_ Lateral_Velocity_knots : 7|16@0- (0.00539957,0) [0|0] "knots" Vector__XXX
+ SG_ Yaw_Rate : 23|16@0- (0.01,0) [0|0] "deg/s" Vector__XXX
+ SG_ Roll_Angle : 39|16@0- (0.01,0) [0|0] "degrees" Vector__XXX
+ SG_ Longitudinal_Velocity_knots : 55|16@0- (0.00539957,0) [0|0] "knots" Vector__XXX
+ SG_ Lateral_Velocity_kmh : 7|16@0- (0.01,0) [0|0] "km/h" Vector__XXX
+ SG_ Lateral_Velocity_mph : 7|16@0- (0.00621371,0) [0|0] "mph" Vector__XXX
+ SG_ Lateral_Velocity_ms : 7|16@0- (0.00277778,0) [0|0] "m/s" Vector__XXX
+ SG_ Longitudinal_Velocity_kmh : 55|16@0- (0.01,0) [0|0] "km/h" Vector__XXX
+ SG_ Longitudinal_Velocity_mph : 55|16@0- (0.00621371,0) [0|0] "mph" Vector__XXX
+ SG_ Longitudinal_Velocity_ms : 55|16@0- (0.00277778,0) [0|0] "m/s" Vector__XXX
+
+BO_ 776 Message6: 8 Vector__XXX
+ SG_ Latitude_48bit : 7|48@0- (1e-07,0) [0|0] "minutes" Vector__XXX
+ SG_ Position_Quality : 55|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Solution_Type : 63|8@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 777 Message7: 8 Vector__XXX
+ SG_ Longitude_48bit : 7|48@0- (1e-07,0) [0|0] "minutes" Vector__XXX
+ SG_ Robot_Nav_Speed_knots : 55|16@0+ (0.01,0) [0|0] "Knots" Vector__XXX
+ SG_ Robot_Nav_Speed_kmh : 55|16@0+ (0.01852,0) [0|0] "km/h" Vector__XXX
+ SG_ Robot_Nav_Speed_mph : 55|16@0+ (0.0115078,0) [0|0] "mph" Vector__XXX
+ SG_ Robot_Nav_Speed_ms : 55|16@0+ (0.005144444,0) [0|0] "m/s" Vector__XXX
+
+BO_ 787 Message8: 8 Vector__XXX
+ SG_ Slip_Angle_Front_Left : 7|16@0- (0.01,0) [0|0] "Degrees" Vector__XXX
+ SG_ Slip_Angle_Front_Right : 23|16@0- (0.01,0) [0|0] "Degrees" Vector__XXX
+ SG_ Slip_Angle_Rear_Left : 39|16@0- (0.01,0) [0|0] "Degrees" Vector__XXX
+ SG_ Slip_Angle_Rear_Right : 55|16@0- (0.01,0) [0|0] "Degrees" Vector__XXX
+
+BO_ 788 Message9: 8 Vector__XXX
+ SG_ Slip_Angle_COG : 7|16@0- (0.01,0) [0|0] "Degrees" Vector__XXX
+ SG_ Robot_Nav_Satellites : 23|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Robot_Nav_Time_Since_Midnight : 31|24@0+ (0.01,0) [0|0] "Seconds" Vector__XXX
+ SG_ Robot_Nav_True_Heading_2 : 55|16@0+ (0.01,0) [0|0] "Degrees" Vector__XXX
+
+BO_ 802 Message10: 8 Vector__XXX
+ SG_ Trigger_Event_UTC_Part_1 : 7|32@0+ (1,0) [0|0] "Milliseconds" Vector__XXX
+ SG_ Trigger_Event_UTC_Part_2 : 39|32@0+ (1,0) [0|0] "Nanoseconds" Vector__XXX
+
+BO_ 804 Message11: 8 Vector__XXX
+ SG_ Dant_Mode : 0|1@0+ (1,0) [0|0] "On/Off" Vector__XXX
+ SG_ MP_Type_Number : 15|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ FW_Version_Major : 39|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ FW_Version_Minor : 47|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ FW_Version_Build : 55|16@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 810 Message12: 8 Vector__XXX
+ SG_ RobotHead_Vehico : 7|16@0+ (0.01,0) [0|0] "Degrees" Vector__XXX
+ SG_ Speed_kmh_Vehico : 23|16@0+ (0.01852,0) [0|0] "km/h" Vector__XXX
+ SG_ Position_Quality_Vehico : 39|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Solution_Type_Vehico : 47|8@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 811 Message13: 8 Vector__XXX
+ SG_ GPSDayH : 7|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ GPSDayL : 15|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ DiffAge : 23|8@0+ (0.1,0) [0|0] "" Vector__XXX
+ SG_ SerialNumber : 27|20@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ VBoxType : 49|2@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 107 Message14: 8 Vector__XXX
+ SG_ IMU_roll_rate : 0|16@1- (0.01,0) [0|0] "°/s" Vector__XXX
+ SG_ IMU_pitch_rate : 16|16@1- (0.01,0) [0|0] "°/s" Vector__XXX
+ SG_ IMU_yaw_rate : 32|16@1- (0.01,0) [0|0] "°/s" Vector__XXX
+
+BO_ 117 Message15: 8 Vector__XXX
+ SG_ Longitudinal_accel_ : 0|16@1- (0.0004,0) [0|0] "G" Vector__XXX
+ SG_ Lateral_accel_ : 16|16@1- (0.0004,0) [0|0] "G" Vector__XXX
+ SG_ IMU_Z_accel_ : 32|16@1- (0.0004,0) [0|0] "G" Vector__XXX
+
+BO_ 149 Message16: 8 Vector__XXX
+ SG_ Roll_IMU : 0|16@1- (0.01,0) [0|0] "°" Vector__XXX
+ SG_ Pitch_IMU : 16|16@1- (0.01,0) [0|0] "°" Vector__XXX
+ SG_ Robot_heading : 32|16@1+ (0.01,0) [0|0] "°" Vector__XXX
+ SG_ Heading : 48|16@1+ (0.01,0) [0|0] "°" Vector__XXX
+
+BO_ 1536 Message17: 8 Vector__XXX
+ SG_ X_Accel : 7|32@0- (1,0) [-1e+300|1e+300] "g" Vector__XXX
+ SG_ RollRate : 39|32@0- (1,0) [-1e+300|1e+300] "°/s" Vector__XXX
+
+BO_ 1537 Message18: 8 Vector__XXX
+ SG_ Y_Accel : 7|32@0- (1,0) [-1e+300|1e+300] "g" Vector__XXX
+ SG_ PitchRate : 39|32@0- (1,0) [-1e+300|1e+300] "°/s" Vector__XXX
+
+BO_ 1538 Message19: 8 Vector__XXX
+ SG_ Z_Accel : 7|32@0- (1,0) [-1e+300|1e+300] "g" Vector__XXX
+ SG_ YawRate : 39|32@0- (1,0) [-1e+300|1e+300] "°/s" Vector__XXX
+
+
+
+BA_DEF_  "BusType" STRING ;
+BA_DEF_DEF_  "BusType" "CAN";
+SIG_VALTYPE_ 1536 X_Accel : 1;
+SIG_VALTYPE_ 1536 RollRate : 1;
+SIG_VALTYPE_ 1537 Y_Accel : 1;
+SIG_VALTYPE_ 1537 PitchRate : 1;
+SIG_VALTYPE_ 1538 Z_Accel : 1;
+SIG_VALTYPE_ 1538 YawRate : 1;
+

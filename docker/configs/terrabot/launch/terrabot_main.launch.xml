@@ -1,0 +1,33 @@
+<launch>
+    <arg name="hardware_interface" default="odrive"
+        description="ros2_control hardware interface: odrive or mock" />
+    <arg name="can_interface" default="can0" description="CAN interface name (e.g., vcan0, can0)" />
+    <arg name="simulate_can_inputs" default="false"
+        description="Publish mock RC and ODrive CAN traffic; use only with virtual CAN" />
+
+    <include file="$(find-pkg-share terrabot)/launch/robot_description.launch.py">
+        <arg name="hardware_interface" value="$(var hardware_interface)" />
+        <arg name="odrive_can_interface" value="$(var can_interface)" />
+    </include>
+
+    <!-- <include file="$(find-pkg-share terrabot)/launch/terrabot_control.launch.py">
+        <arg name="control_config_file"
+            value="$(find-pkg-share terrabot)/config/terrabot_controllers.yaml" />
+    </include> -->
+
+    <!-- <include file="$(find-pkg-share terrabot)/launch/terrabot_can_interface.launch.py">
+        <arg name="can_interface" value="$(var can_interface)" />
+    </include> -->
+
+    <!-- <include file="$(find-pkg-share terrabot)/launch/mock_can_source.launch.py"
+        if="$(var simulate_can_inputs)">
+        <arg name="can_interface" value="$(var can_interface)" />
+    </include> -->
+
+    <!-- <include file="$(find-pkg-share terrabot)/launch/terrabot_teleop.launch.py">
+        <arg name="twist_mux_config_file" value="$(var terrabot_pkg_share)/config/twist_mux.yaml" />
+    </include> -->
+
+    <include file="$(find-pkg-share terrabot)/launch/terrabot_visualization.launch.py" />
+
+</launch>

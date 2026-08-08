@@ -1,0 +1,11 @@
+{
+  "gnss": {
+    "gnss_pos_topic": "/vbox_node/gps_position",
+    "gnss_vel_topic": "/vbox_node/gps_velocity",
+    "gnss_dual_topic": "/vbox_node/dual_antenna_orientation",
+    "gnss_telemetry_topic": "/vbox_node/telemetry",
+    "lever_arm": [-0.245, 0.240, 0.05],
+    "baseline_ref": [1.0, 0.0, 0.0],
+    "time_sync_threshold": 0.05
+  }
+}
