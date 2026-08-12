@@ -12,7 +12,7 @@
 	url = https://github.com/slaan1001/nav2_config.git
 [submodule "src/velodyne"]
 	path = src/velodyne
-	url = https://github.com/slaan1001/nav2_config.git
+	url = https://github.com/slaan1001/velodyne.git
 [submodule "src/dbcppp"]
 	path = src/dbcppp
 	url = https://github.com/xR3b0rn/dbcppp.git
